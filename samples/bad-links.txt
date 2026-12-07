@@ -1,0 +1,4 @@
+<https://example.org/items?page=2>; REL=NEXT; rel="prev"
+<https://example.org/items?page=3>; title="no rel here"
+<https://example.org/items?page=4>; rel="Next/Page"
+<https://example.org/items?page=5>; rel="next"; anchor="https://example.net/other"
