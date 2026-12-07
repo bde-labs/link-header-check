@@ -1,0 +1,8 @@
+[
+  {"url": "https://example.org/items?page=1", "status": 200,
+   "link": ["<https://example.org/items?page=2>; rel=\"next\", <https://example.org/items?page=3>; rel=\"last\""]},
+  {"url": "https://example.org/items?page=2", "status": 200,
+   "link": ["</items?page=3>; rel=\"next\"", "</items?page=1>; rel=\"prev first\""]},
+  {"url": "https://example.org/items?page=3", "status": 200,
+   "link": ["</items?page=1>; rel=\"first\"", "</items?page=2>; rel=\"prev\""]}
+]
