@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "link-header-check"
+version = "0.1.0"
+description = "Offline RFC 8288 Link header checker: first-wins params, RFC 3986 targets, and rel=next loop, host and HTTPS checks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["link-header", "rfc8288", "pagination", "rel-next", "http", "rfc3986", "api", "linter"]
+dependencies = []
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+link-header-check = "link_header_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/link-header-check"
+Repository = "https://github.com/bde-labs/link-header-check"
+Issues = "https://github.com/bde-labs/link-header-check/issues"
+
+[tool.setuptools]
+packages = ["link_header_check"]
