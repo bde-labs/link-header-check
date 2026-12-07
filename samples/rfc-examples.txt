@@ -1,0 +1,6 @@
+Link: <http://example.com/TheBook/chapter2>; rel="previous"; title="previous chapter"
+Link: </>; rel="http://example.net/foo"
+Link: </terms>; rel="copyright"; anchor="#foo"
+Link: </TheBook/chapter2>; rel="previous"; title*=UTF-8'de'letztes%20Kapitel, </TheBook/chapter4>; rel="next"; title*=UTF-8'de'n%c3%a4chstes%20Kapitel
+Link: <http://example.org/>; rel="start http://example.net/relation/other"
+Link: <https://example.org/>; rel="start", <https://example.org/index>; rel="index"
